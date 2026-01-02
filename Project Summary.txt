@@ -1,0 +1,12 @@
+Project Objectives:
+
+The Objectives can be broken down into the following categories:
+
+1. Dashboard Creation - Identifying the KPI's , design an intuitive and visually appealing dashboard , add interactive visuals and filtering to allow users to explore the data at various levels of granularity.
+
+2. Data Analysis - Provide valuable insights to business entities regarding the effectiveness of their sales strategy through visualisation.
+
+3. Sales forecasting - leverage the historical data and apply time series analysis to generate sale forecast for next 15 days.
+
+4. Actionable insights and recommendations - end goal is to provide insights and actional information to drive strategic deficiency and support  the goal of the company for the growth , efficiency and customer satisfaction. 
+
